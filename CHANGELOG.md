@@ -1,6 +1,6 @@
 # @interop/data-integrity-proof Changelog
 
-## 3.5.1 - TBD
+## 3.5.1 - 2026-12-13
 
 ### Changed
 
