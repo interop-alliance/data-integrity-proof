@@ -1,30 +1,41 @@
 # @interop/data-integrity-proof Changelog
 
+## 3.5.0 - TBD
+
+### Added
+
+- Export `sha256digest()`, the per-environment SHA-256 string digest, for use
+  by cryptosuites.
+
 ## 3.4.8 - 2026-10-12
 
 ### Changed
+
 - Update to latest `@interop/data-integrity-core@8.9.0` (verification method error).
 
 ## 3.4.7 - 2026-10-06
 
 ### Changed
+
 - Update to latest `@interop/jsonld-signatures@11.8.7`.
 
 ## 3.4.6 - 2026-09-25
 
 ### Changed
+
 - Update to latest `@interop/data-integrity-core@8.8.0`
 
 ## 3.4.5 - 2026-08-18
 
 ### Changed
+
 - Update to latest `@interop/data-integrity-core@8.7.1`
 
 ## 3.4.3 - 2026-08-03
 
 ### Changed
 
--  Update to `@interop/data-integrity-core@8.4.0` and related.
+- Update to `@interop/data-integrity-core@8.4.0` and related.
 
 ## 3.4.2 - 2026-07-17
 

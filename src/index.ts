@@ -9,3 +9,4 @@ export type {
   VerifyProofResult
 } from './DataIntegrityProof.js'
 export type { SignatureSuiteClass } from './SuiteClass.js'
+export { sha256digest } from './sha256digest.js'
