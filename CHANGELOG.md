@@ -1,5 +1,16 @@
 # @interop/data-integrity-proof Changelog
 
+## 3.6.0 - TBD
+
+### Added
+
+- Export `sha512digest()`, the per-environment SHA-512 string digest.
+
+### Changed
+
+- Rename the internal `sha256digest*` modules to `sha2digest*`, since they now
+  hold the SHA-256, SHA-384 and SHA-512 digests. Exported names are unchanged.
+
 ## 3.5.1 - 2026-12-13
 
 ### Changed

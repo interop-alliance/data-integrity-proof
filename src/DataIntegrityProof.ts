@@ -12,7 +12,7 @@ import type {
 import type { IDocumentLoader } from '@interop/data-integrity-core/loader'
 import jsigs from '@interop/jsonld-signatures'
 import { base58btc, base64url } from './baseX.js'
-import { sha256digest } from './sha256digest.js'
+import { sha256digest } from './sha2digest.js'
 import * as util from './util.js'
 
 const {

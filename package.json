@@ -33,13 +33,13 @@
   "module": "dist/index.js",
   "browser": {
     "crypto": false,
-    "./dist/sha256digest.js": "./dist/sha256digest-browser.js",
-    "./dist/sha256digest-reactnative.js": false
+    "./dist/sha2digest.js": "./dist/sha2digest-browser.js",
+    "./dist/sha2digest-reactnative.js": false
   },
   "react-native": {
     "crypto": false,
-    "./dist/sha256digest.js": "./dist/sha256digest-reactnative.js",
-    "./dist/sha256digest-browser.js": false
+    "./dist/sha2digest.js": "./dist/sha2digest-reactnative.js",
+    "./dist/sha2digest-browser.js": false
   },
   "types": "dist/index.d.ts",
   "sideEffects": false,

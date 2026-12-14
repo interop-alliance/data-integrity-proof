@@ -8,7 +8,7 @@ import { test, expect } from '@playwright/test'
 test('browser sha256digest produces a 32-byte digest', async ({ page }) => {
   await page.goto('/test/index.html')
   const length = await page.evaluate(async () => {
-    const { sha256digest } = await import('/src/sha256digest-browser.ts')
+    const { sha256digest } = await import('/src/sha2digest-browser.ts')
     const digest = await sha256digest({ string: 'hello world' })
     return digest.length
   })

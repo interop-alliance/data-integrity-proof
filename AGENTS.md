@@ -9,19 +9,19 @@
 ### Dependencies
 
 - Runtime: `@interop/jsonld-signatures`, `@scure/base` (base58 / base64url
-  encoding, via `src/baseX.ts`), and `@noble/hashes` (React Native SHA-256).
+  encoding, via `src/baseX.ts`), and `@noble/hashes` (React Native SHA-2 digests).
 - Cryptosuite/key/loader packages used in tests come from the `@interop/` forks
   (`@interop/ed25519-verification-key`, `@interop/ed25519-signature`,
   `@interop/security-document-loader`). Shared interfaces (`ISigner`,
   `IVerifier`, `IVerificationResult`, `IDocumentLoader`, `IVerificationMethod`)
   are imported as types from `@interop/data-integrity-core`.
 
-### Isomorphic SHA-256
+### Isomorphic SHA-2 digests
 
-`src/sha256digest.ts` (Node, `node:crypto`) is swapped at consumer build time
-to `sha256digest-browser.ts` (WebCrypto) or `sha256digest-reactnative.ts`
+`src/sha2digest.ts` (Node, `node:crypto`) is swapped at consumer build time
+to `sha2digest-browser.ts` (WebCrypto) or `sha2digest-reactnative.ts`
 (`@noble/hashes`) via the `browser` / `react-native` fields in `package.json`,
-which map the compiled `./dist/sha256digest.js`. When adding new
+which map the compiled `./dist/sha2digest.js`. When adding new
 environment-specific modules, follow this same three-variant + package.json-map
 pattern.
 
