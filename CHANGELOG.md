@@ -1,11 +1,17 @@
 # @interop/data-integrity-proof Changelog
 
+## 3.5.1 - TBD
+
+### Changed
+
+- Update to latest `rimraf`, `@noble/*`, and di core.
+
 ## 3.5.0 - 2026-12-13
 
 ### Added
 
-- Export `sha256digest()`, the per-environment SHA-256 string digest, for use
-  by cryptosuites.
+- Export `sha256digest()` and a new `sha384digest()`, the per-environment
+  SHA-256 and SHA-384 string digests, for use by cryptosuites.
 
 ## 3.4.8 - 2026-10-12
 
