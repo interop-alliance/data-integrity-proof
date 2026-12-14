@@ -32,29 +32,24 @@
   },
   "module": "dist/index.js",
   "browser": {
-    "crypto": false,
-    "./dist/sha2digest.js": "./dist/sha2digest-browser.js",
-    "./dist/sha2digest-reactnative.js": false
+    "crypto": false
   },
   "react-native": {
-    "crypto": false,
-    "./dist/sha2digest.js": "./dist/sha2digest-reactnative.js",
-    "./dist/sha2digest-browser.js": false
+    "crypto": false
   },
   "types": "dist/index.d.ts",
   "sideEffects": false,
   "dependencies": {
-    "@interop/data-integrity-core": "^8.14.0",
+    "@interop/data-integrity-core": "^8.16.0",
     "@interop/jsonld-signatures": "^11.9.0",
-    "@noble/hashes": "^2.5.0",
     "@scure/base": "^2.2.0"
   },
   "devDependencies": {
     "@digitalbazaar/data-integrity-context": "^2.0.1",
     "@digitalbazaar/multikey-context": "^2.0.1",
     "@eslint/js": "^10.0.1",
-    "@interop/ed25519-signature": "^7.3.0",
-    "@interop/ed25519-verification-key": "^8.2.2",
+    "@interop/ed25519-signature": "^7.4.0",
+    "@interop/ed25519-verification-key": "^8.3.0",
     "@interop/security-document-loader": "^10.1.6",
     "@playwright/test": "^1.60.0",
     "@types/node": "^25.9.1",

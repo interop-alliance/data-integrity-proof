@@ -1,5 +1,13 @@
 # @interop/data-integrity-proof Changelog
 
+## 3.6.1 - TBD
+
+### Changed
+
+- Re-export `sha256digest()`, `sha384digest()` and `sha512digest()` from
+  `@interop/data-integrity-core/sha2digest` (core `^8.16.0`) and remove the
+  local copies and the `@noble/hashes` dependency. The public API is unchanged.
+
 ## 3.6.0 - 2026-12-13
 
 ### Added

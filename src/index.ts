@@ -9,4 +9,8 @@ export type {
   VerifyProofResult
 } from './DataIntegrityProof.js'
 export type { SignatureSuiteClass } from './SuiteClass.js'
-export { sha256digest, sha384digest, sha512digest } from './sha2digest.js'
+export {
+  sha256digest,
+  sha384digest,
+  sha512digest
+} from '@interop/data-integrity-core/sha2digest'

@@ -1,18 +1,29 @@
 import { test, expect } from '@playwright/test'
 
 /**
- * Smoke test for the browser isomorphic code path: the WebCrypto-backed
- * SHA-256 digest and base58btc encoding, exercised in real Chromium via the
- * Vite dev server. The full sign/verify suite runs in Node (see test/node).
+ * Smoke test for the browser isomorphic code path: the package root's SHA-2
+ * re-exports and base58btc encoding, exercised in real Chromium via the Vite
+ * dev server. The full sign/verify suite runs in Node (see test/node).
  */
-test('browser sha256digest produces a 32-byte digest', async ({ page }) => {
+test('browser root exports sha256digest with a known vector', async ({
+  page
+}) => {
   await page.goto('/test/index.html')
-  const length = await page.evaluate(async () => {
-    const { sha256digest } = await import('/src/sha2digest-browser.ts')
-    const digest = await sha256digest({ string: 'hello world' })
-    return digest.length
+  const result = await page.evaluate(async () => {
+    const mod = await import('/src/index.ts')
+    const digest = await mod.sha256digest({ string: 'hello world' })
+    return {
+      hasAll:
+        typeof mod.sha256digest === 'function' &&
+        typeof mod.sha384digest === 'function' &&
+        typeof mod.sha512digest === 'function',
+      hex: [...digest].map(b => b.toString(16).padStart(2, '0')).join('')
+    }
   })
-  expect(length).toBe(32)
+  expect(result.hasAll).toBe(true)
+  expect(result.hex).toBe(
+    'b94d27b9934d3e08a52e52d7da7dabfac484efe37a5380ee9088f7ace2efcde9'
+  )
 })
 
 test('browser base58btc round-trips bytes', async ({ page }) => {

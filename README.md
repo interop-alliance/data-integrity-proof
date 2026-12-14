@@ -7,10 +7,9 @@
 
 This is a TypeScript, isomorphic (Node.js / browser / React Native) fork of
 [`@digitalbazaar/data-integrity`](https://github.com/digitalbazaar/data-integrity).
-It is written in TypeScript and builds to ESM, swaps the base-encoding and
-SHA-256 implementations to per-environment variants (`node:crypto`, WebCrypto,
-and `@noble/hashes` for React Native), and uses the `@interop/` forks of its
-dependencies.
+It is written in TypeScript and builds to ESM, re-exports the per-environment
+SHA-2 digests from `@interop/data-integrity-core`, and uses the `@interop/`
+forks of its dependencies.
 
 ## Table of Contents
 
